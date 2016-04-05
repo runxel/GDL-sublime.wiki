@@ -17,3 +17,7 @@ Then go to `Preferences > Settings – More > Syntax Specific – User`. The fil
 Of course you can point to you own scheme here also. 
   
 The second option will create vertical rulers behind 80 and 120 chars. This is only for a visual reminder not to create to long lines while coding.
+
+***
+
+If you want so sneek peek into my general ST user settings, you can do this [here](https://gist.github.com/runxel/4643bf799d92ce2f7739a71dd5394609).
