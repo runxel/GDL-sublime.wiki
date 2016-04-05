@@ -1,1 +1,5 @@
-Welcome to the GDL-sublime wiki!
+# GDL for Sublime Text Wiki
+Welcome to the help sites.
+
+Most stuff should not need that much explanation.
+The important things are already written in the [Readme](https://github.com/runxel/GDL-sublime/blob/master/README.md).
