@@ -21,7 +21,7 @@
 · keyword.gdl.shape.3D.cut  
 · keyword.gdl.shape.3D.seo  
 · keyword.gdl.shape.3D.text  
-· keyword.gdl.shape.nurbs.geo   
+· keyword.gdl.shape.nurbs   
 · keyword.gdl.shape.3D.other  
 · keyword.gdl.symbol  
 · keyword.gdl.hotedits  
