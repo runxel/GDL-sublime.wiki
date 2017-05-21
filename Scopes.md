@@ -88,10 +88,10 @@ In the provided color scheme for instance all scopes beginning with `keyword` ar
 ### How to change the look
 If you want to have finer markup distinctions between the scopes listed above, the easiest way is to use the [thTheme-Editor](http://tmtheme-editor.herokuapp.com/#!/editor/theme/GDL%20dark).  
 Select either the `GDL dark` or `GDL light` theme in the gallery. You can also change all of the existing color, beginning with the background of the Sublime Text edit pane.  
-To make finer markup styles klick on the plus button. You can give it a name you like and style it how you would like. Then copy&paste one of the desired scopes. Remember: You might not need the whole scope! E.g. `keyword.gdl.shape`.  
+To make finer markup styles klick on the plus button. You can give it a name you like and style it how you would like. Then copy & paste one of the desired scopes. Remember: You might not want to be over-specific (needing the whole scope)! E.g. `keyword.gdl.shape` will get `keyword.gdl.shape.3d.basic` as well as `keyword.gdl.shape.nurbs` and so on.  
 
 
 ### FAQ
 _• Why are the scopes named this way? Looks inconsistent._  
 They are named this way to be compatible to existing color schemes.  
-Thus, even if you are not using a tailored scheme, you should have some basic syntax highlighting.  
+Thus, even if you are not using _any_ tailored scheme, you should have some _basic_ syntax highlighting.  
