@@ -6,4 +6,5 @@ The important things are already written in the [Readme](https://github.com/runx
 
 ### Contents:
 * [see a list of all defined scopes](Scopes)
+* [Syntax highlighting](Themes-and-colors)
 * [Syntax specific Sublime Text Settings I can recommend](Syntax-specific-settings)
