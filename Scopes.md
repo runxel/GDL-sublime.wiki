@@ -75,6 +75,7 @@
 * constant.language.boolean.true.gdl  
 * constant.language.boolean.false.gdl  
 
+___
 
 ### How does it work?
 Easy to spot that scopes have 3 distinct parts:  
