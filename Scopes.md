@@ -82,7 +82,7 @@ Easy to spot that scopes have 3 distinct parts:
 Take `support.type.gdl.attribute` for example.  
 You read it from left to right. `support.type` is a general indicator. `gdl` is the language indicator. `attribute` is for finer distinction inside of the language.  
 If Sublime Text does not find a defined scope (inside the color scheme) satisfying the exact complete set, it will iterating through the scope from right to left, from point to point, omitting the last part until the scope has been met.  
-In the provided color scheme for instance all scopes beginning with `keyword` are not subdivided, thus getting the same markup in ST.  
+In the provided color scheme for instance all scopes beginning with `keyword` are not subdivided in the provided theme, thus getting the same markup in ST.  
 
 
 ### How to change the look
