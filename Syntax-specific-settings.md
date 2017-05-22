@@ -19,7 +19,7 @@ The file should be empty when opened the first time. In any case I recommend to 
 Please note: There is also a "GDL-light" option available. If you are more the traditionell architect type and less a programmer, this might be the right for you.  
 Of course you can point to you own scheme here also. 
 
-[HELP I DON'T LIKE THE COLORS](../Themes-and-colors)
+[HELP I DON'T LIKE THE COLORS](https://github.com/runxel/GDL-sublime/wiki/Themes-and-colors)
   
 The second option will create vertical rulers behind 80 and 120 chars. This acts only as a visual reminder not to create too long lines while coding.
 
