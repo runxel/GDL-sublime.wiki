@@ -17,7 +17,6 @@ On newer ST 3 builds the settings are located in `Preferences > Settings – Syn
 The file is empty when opened the first time. In any case proceed with copying atleast the first line, so you get proper syntax highlighting.    
 Please note: There is also a `GDL-light` option available. If you are more the traditional architect type and less a programmer, this might be the right one for you.  
 Of course you can point to your own scheme here also.  
-If neither of the options satisfy you, copy one of the `.tmTheme` files to another folder and modify it.
   
 The second option will create vertical rulers behind 80 and 120 chars. This acts only as a visual reminder not to create too long lines while coding.
 
